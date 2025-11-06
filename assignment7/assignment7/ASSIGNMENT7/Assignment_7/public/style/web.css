@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.7;
+    background-color: #302e2f; 
+}
+
+header {
+    background: #272425; 
+    color: #fff;
+    padding: 12px 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 25px;
+}
+
+nav .logo a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+nav .nav-links {
+    display: flex;
+    list-style-type: none;
+}
+
+nav .nav-links li {
+    margin: 0 18px;
+}
+
+nav .nav-links li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 17px;
+    padding: 6px 10px;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+nav .nav-links li a:hover {
+    background-color: #434042;
+}
+
+nav .hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+nav .hamburger .bar {
+    width: 25px;
+    height: 3px;
+    margin: 4px;
+    background-color: #fff;
+}
+
+#home,
+#about,
+#contact {
+    padding: 45px 25px;
+    max-width: 1000px;
+    margin: 30px auto;
+    background-color: #fff;
+    border-radius: 14px;
+    box-shadow: 0 6px 14px rgba(215, 204, 208, 0.28);
+}
+
+#home h1,
+#about h1,
+#contact h1 {
+    color: #272425;
+    font-size: 34px;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+    text-transform: capitalize;
+}
+
+#about h3 {
+    color: #272425;
+    font-size: 22px;
+    margin-top: 12px;
+    margin-bottom: 5px;
+}
+
+#about ul li {
+    color: #454545;
+    margin-bottom: 6px;
+}
+
+#contact input,
+#contact textarea {
+    padding: 12px;
+    font-size: 15px;
+    width: 100%;
+    border: 1px solid #302e2f;
+    border-radius: 8px;
+    background-color: #fff9fc;
+    transition: 0.2s;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+    border-color: #272425;
+    outline: none;
+}
+
+#contact button {
+    background-color: #272425;
+    color: #fff;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    font-size: 16px;
+    letter-spacing: 0.3px;
+}
+
+#contact button:hover {
+    background-color: #272425;
+    transform: scale(1.05);
+}
+
+footer {
+    text-align: center;
+    padding: 12px;
+    width: 100%;
+    background-color: #272425;
+    color: #fff;
+    bottom: 0;
+    position: fixed;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+}
+
+@media (max-width: 768px) {
+    nav .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        align-items: center;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        background-color: #272425;
+        padding: 20px 0;
+    }
+
+    nav .nav-links.active {
+        display: flex;
+    }
+
+    nav .hamburger {
+        display: flex;
+    }
+
+    nav .nav-links li {
+        margin: 10px 0;
+    }
+
+    nav .nav-links li a {
+        font-size: 20px;
+        padding: 12px 30px;
+    }
+}
